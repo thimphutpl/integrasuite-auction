@@ -1,0 +1,24 @@
+{
+ "app": "integrasuite_auction",
+ "creation": "2026-11-28 12:05:00.061522",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "icon": "storefront-duotone",
+   "link_to": "Auction Home",
+   "link_type": "Sidebar",
+   "title": "Auction "
+  }
+ ],
+ "modified": "2026-11-28 12:05:00.061522",
+ "modified_by": "Administrator",
+ "mount_on": "integrasuite_auction",
+ "name": "gauaqp5dqm",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": ""
+}

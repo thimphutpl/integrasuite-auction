@@ -21,6 +21,7 @@
   "address_details_section",
   "country",
   "dzongkhag",
+  "column_break_efjk",
   "gewog",
   "village",
   "defaults_section",
@@ -547,13 +548,17 @@
    "fieldtype": "Data",
    "label": "Grower Display Name",
    "read_only": 1
+  },
+  {
+   "fieldname": "column_break_efjk",
+   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-04 11:27:30.440007",
- "modified_by": "lek.nath@thimphutechpark.bt",
+ "modified": "2026-12-02 10:58:44.798846",
+ "modified_by": "Administrator",
  "module": "Auction",
  "name": "Grower",
  "naming_rule": "By \"Naming Series\" field",

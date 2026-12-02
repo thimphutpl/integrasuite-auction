@@ -40,7 +40,7 @@ class LotCard(BuyingController):
 		from frappe.types import DF
 		from integrasuite_auction.auction.doctype.lot_card_item.lot_card_item import LotCardItem
 
-		activity: DF.Data | None
+		activity: DF.Link | None
 		advance_amount: DF.Currency
 		advance_payment_mode: DF.Link | None
 		amended_from: DF.Link | None

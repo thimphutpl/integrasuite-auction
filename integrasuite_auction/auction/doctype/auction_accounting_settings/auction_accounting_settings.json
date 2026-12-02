@@ -8,14 +8,15 @@
   "auction_account_details_section",
   "company",
   "grower_payable_account",
-  "bidder_receivable_account",
-  "commission_income_account",
   "registration_fee_income_account",
   "security_deposit_liability_account",
   "warehouse",
+  "warehouse_account",
+  "column_break_hgif",
+  "bidder_receivable_account",
+  "commission_income_account",
   "cash_account",
   "bank_account",
-  "warehouse_account",
   "unloading_charges_payable_account"
  ],
  "fields": [
@@ -97,13 +98,17 @@
    "fieldtype": "Link",
    "label": "Unloading Charges Payable Account",
    "options": "Account"
+  },
+  {
+   "fieldname": "column_break_hgif",
+   "fieldtype": "Column Break"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-11-17 11:57:01.417200",
+ "modified": "2026-12-02 10:57:52.885033",
  "modified_by": "Administrator",
  "module": "Auction",
  "name": "Auction Accounting Settings",

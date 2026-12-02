@@ -91,8 +91,9 @@
   },
   {
    "fieldname": "activity",
-   "fieldtype": "Data",
-   "label": "Activity"
+   "fieldtype": "Link",
+   "label": "Activity",
+   "options": "Activity"
   },
   {
    "fieldname": "posting_date",
@@ -359,7 +360,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-11-17 09:40:37.806200",
+ "modified": "2026-12-02 11:00:26.472175",
  "modified_by": "Administrator",
  "module": "Auction",
  "name": "Lot Card",

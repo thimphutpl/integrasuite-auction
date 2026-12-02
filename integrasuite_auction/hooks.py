@@ -9,11 +9,13 @@ app_license = "mit"
 # bodies instead of form-encoded, per-key JSON-stringified values.
 use_json_request_body = True
 
+app_logo_url = "/assets/integrasuite_auction/images/auction-logo.png"
+
 add_to_apps_screen = [
     {
         "name": "integrasuite_auction",
         "title": "Auction",
-        "logo": "/files/Auction_logo.png",
+        "logo": "/assets/integrasuite_auction/images/auction-logo.png",
         "route": "/desk/auction",
     }
 ]
